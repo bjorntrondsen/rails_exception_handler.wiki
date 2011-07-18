@@ -1,1 +1,1 @@
-Welcome to the rails_exception_handler wiki!
+https://github.com/Sharagoz/rails_exception_handler/wiki/Interaction-authorization-mechanisms
