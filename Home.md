@@ -1,1 +1,1 @@
-https://github.com/Sharagoz/rails_exception_handler/wiki/Interaction-authorization-mechanisms
+[[Interaction with authorization mechanisms]]
