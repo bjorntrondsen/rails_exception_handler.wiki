@@ -4,7 +4,7 @@ Let's say you have a created a web shop and you have scheduler that runs once a 
 
 Here's what the code would look like
 ```ruby
-class Order
+class Order < ActiveRecord::Base
   def self.clear_abandoned
     begin
       # Do your thing
