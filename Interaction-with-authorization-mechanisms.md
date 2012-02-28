@@ -1,4 +1,4 @@
-The error responses are rendered through the standard Rails stack, so if you're using an authentication mechanism like declarative_authorization and have it set up to block everything by default, then you will need to grant access two actions in the error_response_controller. They are called :index and :dummy_action.
+The error responses are rendered through the standard Rails stack, so if you're using an authentication mechanism like declarative_authorization and have it set up to block everything by default, then you will need to grant access to actions in the error_response_controller. They are called :index and :dummy_action.
 
 For declarative_authorization, add this line to **config/initializers/rails_exception_handler.rb**:
 
