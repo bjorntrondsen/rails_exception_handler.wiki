@@ -3,6 +3,7 @@ You might want to catch exceptions that happens outside of Rack, for instance if
 Let's say you have a created a web shop and you have scheduler that runs once a week to clear out orders that was abandoned before they were confirmed. The scheduler simply calls Order.clear_abandoned. If something goes wrong there, you will not be notified unless you write some code to catch the exception manually.
 
 Here's what the code would look like
+
 ```ruby
 class Order < ActiveRecord::Base
   def self.clear_abandoned
