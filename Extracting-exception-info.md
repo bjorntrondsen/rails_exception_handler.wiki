@@ -1,5 +1,6 @@
 This page is work in progress. Feel free to extend it.
 
+```ruby
 config.store_request_info do |storage,request|
   storage[:target_url] =    request.url
   storage[:referer_url] =   request.referer
@@ -23,3 +24,4 @@ config.store_global_info do |storage|
   storage[:app_name] =     Rails.application.class.parent_name
   storage[:created_at] =   Time.now
 end
+```
