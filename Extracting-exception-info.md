@@ -28,7 +28,7 @@ config.store_environment_info do |storage,env|
   #env["REMOTE_HOST"]
   #env["REQUEST_METHOD"]
   #env["REQUEST_URI"]
-  #env["CRIPT_NAME"]
+  #env["SCRIPT_NAME"]
   #env["SERVER_NAME"]
   #env["SERVER_PORT"]
   #env["SERVER_PROTOCOL"]
