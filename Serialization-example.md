@@ -1,4 +1,4 @@
-ActiveRecord serialization has been available since Rails 3.0. The more advanced ActiveRecord storage has been available since Rails 3.2. This enables you to store and retrieve raw ruby objects in the database.
+ActiveRecord serialization has been available since Rails 3.0. (The more advanced ActiveRecord storage has been available since Rails 3.2). This enables you to store and retrieve raw ruby objects in the database.
 
 Using this feature is as simple as telling active_record which field(s) should be serialized:
 
