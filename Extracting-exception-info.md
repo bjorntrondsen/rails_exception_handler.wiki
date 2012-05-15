@@ -1,6 +1,6 @@
 Here are some examples of information you might want to extract. Feel free to extend this page.
 
-If you are going to store a lot of parameters, you may want to consider using ActiveRecord serialization to store some of the information in the same database field. Quick example.
+If you are going to store a lot of parameters, you may want to consider using ActiveRecord serialization to store some of the information in the same database field. [[Serialization example]].
 
 ```ruby
 # Check out ActionDispatch::Request and Rack::Request for more options
