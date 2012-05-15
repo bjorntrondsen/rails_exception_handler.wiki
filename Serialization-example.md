@@ -8,7 +8,7 @@ class MyModel < ActiveRecord::Base
 end
 ```
 
-Example: Storing the environment info in a single database field using serialization.
+Example: Storing the environment info in a single database field using serialization, so that we dont have to create separate fields for each one.
 
 ```ruby
 config.store_environment_info do |storage,env|
