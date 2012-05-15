@@ -20,27 +20,27 @@ config.store_exception_info do |storage,exeception|
 end
 
 config.store_environment_info do |storage,env|
-storage[:gateway_interface] = env["GATEWAY_INTERFACE"]
-# Here is just a small part of what is available in the environment hash:
-#env["PATH_INFO"]
-#env["QUERY_STRING"]
-#env["REMOTE_ADDR"]
-#env["REMOTE_HOST"]
-#env["REQUEST_METHOD"]
-#env["REQUEST_URI"]
-#env["CRIPT_NAME"]
-#env["SERVER_NAME"]
-#env["SERVER_PORT"]
-#env["SERVER_PROTOCOL"]
-#env["SERVER_SOFTWARE"]
-#env["HTTP_HOST"]
-#env["HTTP_CONNECTION"]
-#env["HTTP_USER_AGENT"]
-#env["HTTP_ACCEPT"]
-#env["HTTP_ACCEPT_ENCODING"]
-#env["HTTP_ACCEPT_LANGUAGE"]
-#env["HTTP_ACCEPT_CHARSET"]
-#env["HTTP_COOKIE"]
+  storage[:gateway_interface] = env["GATEWAY_INTERFACE"]
+  # Here is just a small part of what is available in the environment hash:
+  #env["PATH_INFO"]
+  #env["QUERY_STRING"]
+  #env["REMOTE_ADDR"]
+  #env["REMOTE_HOST"]
+  #env["REQUEST_METHOD"]
+  #env["REQUEST_URI"]
+  #env["CRIPT_NAME"]
+  #env["SERVER_NAME"]
+  #env["SERVER_PORT"]
+  #env["SERVER_PROTOCOL"]
+  #env["SERVER_SOFTWARE"]
+  #env["HTTP_HOST"]
+  #env["HTTP_CONNECTION"]
+  #env["HTTP_USER_AGENT"]
+  #env["HTTP_ACCEPT"]
+  #env["HTTP_ACCEPT_ENCODING"]
+  #env["HTTP_ACCEPT_LANGUAGE"]
+  #env["HTTP_ACCEPT_CHARSET"]
+  #env["HTTP_COOKIE"]
 end
 
 config.store_global_info do |storage|
