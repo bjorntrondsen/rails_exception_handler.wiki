@@ -15,4 +15,4 @@ role :guest do
 end
 ```
 
-If you are using a different authorization mechanism, like CanCan, I'd appreciate if you'd update this entry with instructions on how to properly configure it for the exception handler.
+If you are using a different authorization mechanism, like CanCan, I'd appreciate if you'd update this entry with instructions on how to configure it for the exception handler.
