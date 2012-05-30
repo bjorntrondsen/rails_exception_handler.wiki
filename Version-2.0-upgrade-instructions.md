@@ -1,4 +1,6 @@
-Version 2 supports an API for configuring what information you wish to store about the exception that occurred. To make version 2 backwards compatible with version 1 you need to add the following configuration to 
+The big change in version 2 is that the users now have control over what information to store when an exception occurs.
+
+To make version 2 backwards compatible with version 1 you need to add the following configuration to 
 **config/initializers/rails_exception_handler.rb**:
 
 ```ruby
