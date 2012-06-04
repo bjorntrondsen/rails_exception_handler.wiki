@@ -18,7 +18,7 @@ config.store_exception_info do |storage,exception|
 end
 
 config.store_environment_info do |storage,env|
-  # Not in use in v1.0, leave it out if you want
+  # Not in use in version 1, can be removed
 end
 
 config.store_global_info do |storage|
