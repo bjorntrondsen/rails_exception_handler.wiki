@@ -10,8 +10,12 @@ class Order < ActiveRecord::Base
     begin
       # Do your thing
     rescue Exception => exception
-      exception_handler = RailsExceptionHandler::Handler.new({'REQUEST_METHOD' => "GET", "rack.input" => ""}, exception)
-      exception_handler.handle_exception
+      if(RailsExceptionHandler.configuration.activate?)
+        exception_handler = RailsExceptionHandler::Handler.new({'REQUEST_METHOD' => "GET", "rack.input" => ""}, exception)
+        exception_handler.handle_exception
+      else
+        raise exception
+      end
     end
   end
 end
