@@ -15,4 +15,21 @@ role :guest do
 end
 ```
 
-If you are using a different authorization mechanism, like CanCan, I'd appreciate if you'd update this entry with instructions on how to configure it for the exception handler.
+### Using CanCan
+
+For CanCan, the callback content can be set as following:
+```ruby
+config.after_initialize do
+  ErrorResponseController.send(:skip_authorize_resource)
+end
+```
+or more precisely
+```ruby
+config.after_initialize do
+  ErrorResponseController.send(:skip_authorize_resource, :only => [:index, :dummy_action])
+end
+```
+
+Which will grant access to any user.
+
+If you are using another authorization mechanism or know how to define more precisely CanCan authorizations, I'd appreciate if you'd update this entry with instructions on how to configure it for the exception handler.
