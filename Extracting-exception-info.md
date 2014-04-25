@@ -14,9 +14,9 @@ If you are going to store a lot of parameters, you may want to consider using Ac
 end
 
 config.store_exception_info do |storage,exeception|
-  storage[:class_name] =   exception.class.to_s
-  storage[:message] =      exception.to_s
-  storage[:trace] =        exception.backtrace.join("\n")
+  storage[:class_name] = exception.class.to_s
+  storage[:message]    = exception.to_s
+  storage[:trace]      = exception.backtrace.join("\n")
 end
 
 config.store_environment_info do |storage,env|
