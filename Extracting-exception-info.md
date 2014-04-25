@@ -46,7 +46,7 @@ end
 config.store_global_info do |storage|
   # This method doesnt provide anything that the other methods doesnt.
   # It is just there to help you keep the storage configuration tidy.
-  storage[:app_name] =     Rails.application.class.parent_name
-  storage[:created_at] =   Time.zone.now
+  storage[:app_name]   = Rails.application.class.parent_name
+  storage[:created_at] = Time.zone.now
 end
 ```
