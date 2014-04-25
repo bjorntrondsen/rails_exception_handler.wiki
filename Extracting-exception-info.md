@@ -4,13 +4,13 @@ If you are going to store a lot of parameters, you may want to consider using Ac
 
 ```ruby
 # Check out ActionDispatch::Request and Rack::Request for more options
-config.store_request_info do |storage,request|
-  storage[:target_url] =    request.url
-  storage[:http_method] =   request.request_method
-  storage[:params] =        request.params.inspect
-  storage[:referer_url] =   request.referer
-  storage[:remote_ip] =     request.remote_ip
-  storage[:user_agent] =    request.user_agent
+  config.store_request_info do |storage,request|
+  storage[:target_url]  = request.url
+  storage[:http_method] = request.request_method
+  storage[:params]      = request.params.inspect
+  storage[:referer_url] = request.referer
+  storage[:remote_ip]   = request.remote_ip
+  storage[:user_agent]  = request.user_agent
 end
 
 config.store_exception_info do |storage,exeception|
@@ -47,6 +47,6 @@ config.store_global_info do |storage|
   # This method doesnt provide anything that the other methods doesnt.
   # It is just there to help you keep the storage configuration tidy.
   storage[:app_name] =     Rails.application.class.parent_name
-  storage[:created_at] =   Time.now
+  storage[:created_at] =   Time.zone.now
 end
 ```
