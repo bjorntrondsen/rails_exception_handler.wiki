@@ -1,5 +1,7 @@
 The error responses are rendered through the standard Rails stack, so if you're using an authorization mechanism like declarative_authorization, and have it set up to block everything by default, then you will need to grant access to actions in the error_response_controller. They are called :index and :dummy_action.
 
+### CanCan
+
 For declarative_authorization you can add a line to the after_initialize callback in **config/rails_exception_handler.rb**:
 
 ```ruby
@@ -15,7 +17,7 @@ role :guest do
 end
 ```
 
-### Using CanCan
+### CanCan
 
 For CanCan, the callback content can be set as following:
 ```ruby
