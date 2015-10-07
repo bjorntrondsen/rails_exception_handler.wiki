@@ -35,3 +35,11 @@ end
 Which will grant access to any user.
 
 If you are using another authorization mechanism or know how to define more precisely CanCan authorizations, I'd appreciate if you'd update this entry with instructions on how to configure it for the exception handler.
+
+### Pundit
+```ruby
+config.after_initialize do
+  ErrorResponseController.send(:after_action, :verify_authorized, except: [:index, :dummy_action])
+  ErrorResponseController.send(:after_action, :verify_policy_scoped, except: [:index, :dummy_action])
+end
+```
