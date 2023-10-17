@@ -6,4 +6,4 @@
 
 [[Extracting exception info]]
 
-[[Testing]]
+[[Rspec / Testing](https://github.com/bjorntrondsen/rails_exception_handler/wiki/Testing)]
