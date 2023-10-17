@@ -1,4 +1,4 @@
-Because modifying the middleware stack at runtime is hard, you can keep the exception handler enabled during boot by enabling it for the test environment in the initializer, and then toggling it on/off from Rspec on a test by test basis.
+Modifying middleware at runtime is hard, so if you use gems like `capybara` and `parallel_tests` it's probably easiest to just keep the exception handler enabled during boot to get the middleware inserted and then toggle it on off on a test by test basis from Rspec.
 
 config/initializers/rails_exception_handler.rb
 ```ruby
